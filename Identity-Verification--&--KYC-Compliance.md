@@ -1,5 +1,3 @@
-I'll create a comprehensive markdown documentation for the identity verification system:
-
 # Self-Hosted Identity Verification System
 
 ## Overview
