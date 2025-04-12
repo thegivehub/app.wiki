@@ -1,7 +1,7 @@
 # Self-Hosted Identity Verification System
 
 ## Overview
-This system provides a self-hosted solution for identity verification using government-issued documents and facial biometrics. It's designed to help platforms comply with KYC (Know Your Customer) regulations while maintaining user privacy through local data handling.
+This document provides an overview of our self-hosted solution for identity verification using government-issued documents and facial biometrics. It's designed to help platforms comply with KYC (Know Your Customer) regulations while maintaining user privacy through local data handling.
 
 ## Features
 
